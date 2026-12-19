@@ -1,5 +1,7 @@
 # DNS Security Analytics
 
+[![CI](https://github.com/T4D0M3K4/dns-security-analytics/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/T4D0M3K4/dns-security-analytics/actions/workflows/ci.yml)
+
 **Analiza DNS saobraćaja i detekcija bezbjednosnih anomalija primjenom Data Engineering tehnika**
 
 An academic offline DNS analysis application for the course *Zaštita komunikacija i protokoli*. It investigates high query frequency, NXDOMAIN concentration, DGA-like names and tunneling-like naming patterns using two public CTU captures. Alerts retain observed values and satisfied thresholds for inspection; they do not prove malicious intent.
@@ -10,6 +12,10 @@ CTU Normal PCAP + CTU Malware PCAP
   → lexical + UTC minute features → four rules → explainable alerts
   → provenance-based reporting views → Apache Superset
 ```
+
+## Continuous integration
+
+[CI](docs/ci.md) runs Python 3.11 tests and disposable PostgreSQL 17 integration tests on pushes and pull requests to `main`, and on manual dispatch. Full CTU reproduction and live Superset checks remain local.
 
 ## Verified reference results
 
