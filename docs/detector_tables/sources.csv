@@ -1,0 +1,4 @@
+capture,source_ip,events,windows,records,none,single,multiple,alerting,HIGH_DNS_FREQUENCY,HIGH_NXDOMAIN_RATIO,DGA_LIKE,TUNNEL_LIKE
+normal,10.0.0.34,3029,110,4,106,4,0,4,4,0,0,0
+malware,10.0.2.103,2678,72,131,5,3,64,67,0,67,64,0
+malware,fe80::50be:8acf:be49:8c14,2,1,0,1,0,0,0,0,0,0,0
