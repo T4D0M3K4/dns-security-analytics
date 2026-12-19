@@ -1,5 +1,7 @@
 # CTU-only reproduction guide
 
+For native Windows operation use the [PowerShell guide](windows_setup.md). This page uses Bash.
+
 Run commands from the repository root. Only the two public CTU captures are required. For a history-free source export, initialize a new Git repository and make the initial source commit before running the primary CTU CLI: its provenance guard compares core files with `HEAD`. Follow the publication checklist; do not import the old repository history. Verification scope and release limitations are documented in [release_audit.md](release_audit.md).
 
 ## Prerequisites and environment

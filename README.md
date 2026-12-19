@@ -62,7 +62,9 @@ Compares the 110 normal and 73 malware source-minute windows using per-detector 
 
 ## Stack and prerequisites
 
-Python **>=3.11**, psycopg 3, PostgreSQL 17, digest-pinned official Zeek 9.0.1 and Apache Superset 6.1.0 images, Docker Compose v2, pytest and Git. Use Linux/WSL with Docker access, Python venv and curl. Reserve loopback **55434** (analytics) and **8089** (Superset); allow several GB for container images. Superset metadata has its own PostgreSQL volume and no published database port.
+**Windows users** can follow the [PowerShell and Docker Desktop guide](docs/windows_setup.md). The commands below use Bash.
+
+Python **>=3.11**, psycopg 3, PostgreSQL 17, digest-pinned official Zeek 9.0.1 and Apache Superset 6.1.0 images, Docker Compose, pytest and Git. Use Python venv and curl. Reserve loopback **55434** (analytics) and **8089** (Superset). Allow several GB for container images. Superset metadata has its own PostgreSQL volume and no published database port.
 
 ## Data sources
 
